@@ -3,7 +3,15 @@
 **Live demo:** https://chandrasen74.github.io/Casio-W-93/  
 **Repository:** https://github.com/Chandrasen74/Casio-W-93
 
+![Demo GIF of Casio-W-93](demo.gif)
+
+<details>
+<summary>Static screenshot</summary>
+
 ![Screenshot of Casio-W-93](screenshot.png)
+
+
+</details>
 
 ## Overview
 `Casio-W-93` is a HTML/CSS/JavaScript project.
