@@ -1,0 +1,18 @@
+name: Repo checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    permissions:
+      contents: read
+    uses: Chandrasen74/Chandrasen74/.github/workflows/repo-checks-reusable.yml@main
+    with:
+      check_html_refs: true
+      require_root_index: true
